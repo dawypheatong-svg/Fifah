@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><title>วงจรไฟฟ้าและแรงไฟฟ้า ป.6</title>
+<meta name="claude:search" content="สื่อการเรียนรู้วิทยาศาสตร์ ป.6 เรื่องวงจรไฟฟ้าและแรงไฟฟ้า มีห้องทดลองจำลองวงจร ตัวนำ-ฉนวน อนุกรม-ขนาน ไฟฟ้าสถิต แบบทดสอบ 15 ข้อ และตารางสรุป โทนสีเหลืองฟ้าส้ม การ์ตูนสดใส">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8d6;--bg2:#d6efff;--card:#fff;--tx:#12305a;--pri:#1d4ed8;--or:#f97316;--ye:#facc15;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b2a4a;--bg2:#10213f;--card:#243b66;--tx:#f1f5ff}}
+*{box-sizing:border-box}body{margin:0;font-family:Sarabun,sans-serif;color:var(--tx);background:linear-gradient(160deg,var(--bg),var(--bg2));min-height:100vh;font-size:17px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px;background:var(--pri);position:sticky;top:0;z-index:5}
+nav button{flex:none;border:0;border-radius:20px;padding:8px 14px;font:600 15px Sarabun;background:#fff3;color:#fff;cursor:pointer}
+nav button.a{background:var(--ye);color:#12305a}
+.sec{display:none;max-width:900px;margin:auto;padding:16px}.sec.on{display:block;animation:in .4s}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+h1{font-size:2.2em;margin:.2em 0;color:var(--pri);text-shadow:0 3px 0 var(--ye)}h2{color:var(--pri);margin:.2em 0}
+.card{background:var(--card);border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 6px 0 #0001,0 10px 24px #1d4ed822}
+.hero{text-align:center}.big{font-size:70px;letter-spacing:8px;animation:fl 3s ease-in-out infinite;display:inline-block;filter:drop-shadow(0 8px 6px #0003)}
+@keyframes fl{50%{transform:translateY(-12px) rotate(3deg)}}
+.btn{border:0;border-radius:16px;padding:10px 18px;font:800 16px Sarabun;background:var(--or);color:#fff;cursor:pointer;box-shadow:0 4px 0 #b45309;margin:3px}
+.btn:active{transform:translateY(3px);box-shadow:none}.btn.b{background:var(--pri);box-shadow:0 4px 0 #1e3a8a}.btn.on{outline:4px solid var(--ye)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.menu{background:linear-gradient(145deg,#fde68a,#fb923c);color:#12305a;border:0;border-radius:20px;padding:16px;font:800 17px Sarabun;cursor:pointer;box-shadow:0 6px 0 #c2410c}
+.msg{padding:10px 14px;border-radius:14px;background:#dbeafe;color:#12305a;font-weight:600;margin:8px 0;min-height:44px}
+.msg.ok{background:#bbf7d0}.msg.no{background:#fed7aa}
+svg{width:100%;max-width:560px;display:block;margin:auto;touch-action:manipulation}
+.flow{stroke:#fb923c;stroke-width:5;stroke-dasharray:3 14;stroke-linecap:round;animation:fw .7s linear infinite}
+@keyframes fw{to{stroke-dashoffset:-17}}.glow{animation:gl 1s ease-in-out infinite}@keyframes gl{50%{opacity:.2}}
+table{width:100%;border-collapse:collapse}td,th{border:2px solid #93c5fd;padding:6px;text-align:left}th{background:var(--pri);color:#fff}
+.bulbs{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px}.par{flex-direction:column}
+.bulb{font-size:44px;cursor:pointer;transition:.3s;user-select:none}.row{display:flex;align-items:center;gap:6px;justify-content:center}
+.stage{position:relative;height:290px;width:100%;max-width:540px;margin:auto;background:#e0f2fe;border-radius:18px;overflow:hidden;border:3px solid #7dd3fc}
+.drag{position:absolute;font-size:48px;cursor:grab;touch-action:none;user-select:none}.zone{position:absolute;border:3px dashed #f97316;border-radius:16px;text-align:center;font-size:14px;padding:4px}
+.bit{position:absolute;font-size:20px;transition:left .25s,top .25s}.ch{position:absolute;left:0;top:-4px;font:800 18px Sarabun;color:#1d4ed8;white-space:nowrap}
+.ball{position:absolute;width:54px;height:54px;border-radius:50%;color:#fff;font:800 32px/54px Sarabun;text-align:center;touch-action:none;cursor:grab;user-select:none}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border-radius:12px;border:2px solid #93c5fd;background:var(--card);color:var(--tx);font:600 16px Sarabun;cursor:pointer}
+.opt.r{background:#86efac;color:#052e16}.opt.w{background:#fdba74;color:#431407}
+</style></head><body>
+<nav id="nav"></nav>
+<main>
+<section class="sec on" id="home"><div class="card hero"><div class="big">💡🔋⚡🔌</div><h1>วงจรไฟฟ้าและแรงไฟฟ้า</h1><h3>วิทยาศาสตร์ ชั้นประถมศึกษาปีที่ 6</h3>
+<button class="btn" onclick="go('l1')">▶ เริ่มเรียนรู้</button></div>
+<div class="grid" id="menu"></div></section>
+
+<section class="sec" id="l1"><h2>บทเรียนที่ 1 วงจรไฟฟ้าอย่างง่าย</h2>
+<div class="card"><b>วงจรไฟฟ้า</b> คือเส้นทางที่กระแสไฟฟ้าไหลครบรอบจากแหล่งกำเนิด ผ่านอุปกรณ์ แล้วกลับมาที่แหล่งกำเนิด<br>
+🔋 <b>เซลล์ไฟฟ้า/แบตเตอรี่</b> เป็นแหล่งพลังงาน มีขั้วบวก (+) และขั้วลบ (−) · 〰️ <b>สายไฟ</b> เป็นทางให้กระแสไฟฟ้าไหล · 💡 <b>หลอดไฟ</b> เปลี่ยนพลังงานไฟฟ้าเป็นแสง · 🎚️ <b>สวิตช์</b> ปิดหรือเปิดทางไหลของกระแสไฟฟ้า<br>
+<b>วงจรปิด</b> = ทางครบ กระแสไหลได้ หลอดสว่าง · <b>วงจรเปิด</b> = ทางขาด กระแสไหลไม่ได้ หลอดดับ</div>
+<div class="card"><svg id="s1" viewBox="0 0 320 200"></svg><div class="msg" id="m1"></div><div style="text-align:center"><button class="btn" id="sw1" onclick="demo.toggle()">สวิตช์</button></div>
+<small>ลูกศรจุดสีส้มแสดงกระแสไฟฟ้าที่ไหลออกจากขั้วบวกของเซลล์ ผ่านหลอดไฟ แล้วกลับเข้าขั้วลบ</small></div>
+<button class="btn b" onclick="go('lab')">ไปห้องทดลองวงจร →</button></section>
+
+<section class="sec" id="lab"><h2>🔬 ห้องทดลองวงจรไฟฟ้า</h2>
+<div class="card">เลือกอุปกรณ์ แล้วคลิกที่ช่องบนวงจร (4 ช่อง) จากนั้นคลิก <b>จุดมุม</b> เพื่อต่อสายไฟให้ครบ (สีเขียว = ต่อแล้ว, สีแดง = ยังไม่ต่อ) และเลือก ✋ เพื่อกดสวิตช์
+<div id="tools" style="margin:8px 0"></div><svg id="s2" viewBox="0 0 320 200"></svg><div class="msg" id="m2"></div>
+<button class="btn b" onclick="lab.reset()">ล้างวงจร</button></div></section>
+
+<section class="sec" id="l2"><h2>บทเรียนที่ 2 ตัวนำและฉนวนไฟฟ้า</h2>
+<div class="grid"><div class="card"><b>⚙️ ตัวนำไฟฟ้า</b><br>วัสดุที่ให้กระแสไฟฟ้าผ่านได้ดี เช่น 🟠 ทองแดง ⚪ อะลูมิเนียม 🔩 เหล็ก 🥈 เงิน</div>
+<div class="card"><b>🧤 ฉนวนไฟฟ้า</b><br>วัสดุที่ไม่ยอมให้กระแสไฟฟ้าผ่านได้ง่าย เช่น 🛞 ยาง 🧴 พลาสติก 🥛 แก้ว 🪵 ไม้แห้ง</div></div>
+<div class="card"><h3>ทดลอง: นำวัสดุมาต่อในช่องว่างของวงจร</h3>
+<div class="row" style="font-size:40px"><span>🔋</span><span>―</span><span id="slot" style="border:3px dashed #f97316;border-radius:12px;padding:4px 10px;min-width:70px;text-align:center">?</span><span>―</span><span id="b2" class="bulb" style="cursor:default;filter:grayscale(1)">💡</span></div>
+<div id="mats" style="text-align:center"></div><div class="msg" id="m3">เลือกวัสดุเพื่อทดลอง</div>
+<table id="tb2"><tr><th>วัสดุ</th><th>หลอดไฟ</th><th>ชนิด</th></tr></table><div class="msg" id="m3b"></div></div></section>
+
+<section class="sec" id="l3"><h2>บทเรียนที่ 3 การต่อหลอดไฟและเซลล์ไฟฟ้า</h2>
+<div class="grid"><div class="card"><b>อนุกรม</b> ต่อเรียงกันเส้นทางเดียว หลอดหนึ่งขาด ทุกดวงดับ เพิ่มหลอด แต่ละดวงสว่างลดลง (เมื่อใช้เซลล์เท่าเดิม)</div>
+<div class="card"><b>ขนาน</b> แยกเป็นแขนง หลายเส้นทาง หลอดหนึ่งขาด ดวงอื่นยังสว่างได้ แต่ละดวงได้รับความต่างศักย์เท่ากัน</div></div>
+<div class="card"><b>เซลล์อนุกรม</b> ต่อขั้วบวกของเซลล์หนึ่งกับขั้วลบของอีกเซลล์ ได้พลังงานรวมมากขึ้น · <b>เซลล์ขนาน</b> ต่อบวกกับบวก ลบกับลบ แรงเท่าเซลล์เดียว แต่ใช้ได้นานขึ้น</div>
+<div class="card"><h3>ทดลองจำลอง</h3><div>จำนวนหลอด: <span id="nb"></span></div><div>การต่อหลอด: <button class="btn b" data-v="s" onclick="L3.bm='s';L3.draw()">อนุกรม</button><button class="btn b" data-v="p" onclick="L3.bm='p';L3.draw()">ขนาน</button></div>
+<div>จำนวนเซลล์: <span id="nc"></span></div><div>การต่อเซลล์: <button class="btn b" onclick="L3.cm='s';L3.draw()">อนุกรม</button><button class="btn b" onclick="L3.cm='p';L3.draw()">ขนาน</button></div>
+<div id="cells" style="text-align:center;font-size:20px;font-weight:800"></div><div id="bl"></div><div class="msg" id="m4"></div><small>คลิกที่หลอดไฟเพื่อถอดหลอดออก/ใส่กลับ</small></div></section>
+
+<section class="sec" id="l4"><h2>บทเรียนที่ 4–5 แรงไฟฟ้าและผลของแรงไฟฟ้า</h2>
+<div class="card">เมื่อนำวัตถุสองชนิดมาถูกัน ประจุไฟฟ้าลบ (−) ถ่ายโอนจากวัตถุหนึ่งไปอีกวัตถุหนึ่ง วัตถุที่ได้รับประจุลบเพิ่มจะมีประจุลบ ส่วนวัตถุที่เสียประจุลบจะมีประจุบวก (+)<br>
+<b>ประจุต่างชนิดดึงดูดกัน (+ กับ −)</b> · <b>ประจุชนิดเดียวกันผลักกัน (+ กับ + หรือ − กับ −)</b> · แรงไฟฟ้าเกิดได้โดยไม่ต้องสัมผัสกัน</div>
+<div class="card"><h3>กิจกรรมที่ 1 และ 3 ถูให้เกิดประจุ แล้วนำเข้าใกล้เศษกระดาษ</h3>
+<div>เลือกวัตถุ: <button class="btn b" onclick="E1.pick('🎈')">🎈 ลูกโป่ง</button><button class="btn b" onclick="E1.pick('📏')">📏 ไม้บรรทัดพลาสติก</button><button class="btn b" onclick="E1.pick('🪵')">🪵 ไม้ (ไม่เกิดผล)</button></div>
+ลากวัตถุไปถูที่ผม 👧 หลายๆ ครั้ง แล้วลากไปใกล้เศษกระดาษ
+<div class="stage" id="st1"><div class="zone" id="hair" style="left:8px;top:80px;width:110px;height:120px"><span style="font-size:60px">👧</span><br>ผม <b id="hc"></b></div><div class="drag" id="bal" style="left:200px;top:20px">🎈<span class="ch" id="balc"></span></div></div>
+<div class="msg" id="m5">ลากลูกโป่งไปถูที่ผม</div><button class="btn" onclick="E1.reset()">เริ่มใหม่</button></div>
+<div class="card"><h3>กิจกรรมที่ 2 แรงดึงดูดและแรงผลัก</h3>เลือกประจุ: A <button class="btn b" onclick="E2.set('A',1)">+</button><button class="btn b" onclick="E2.set('A',-1)">−</button> B <button class="btn b" onclick="E2.set('B',1)">+</button><button class="btn b" onclick="E2.set('B',-1)">−</button> แล้วลากลูกบอล A เข้าใกล้ B
+<div class="stage" id="st2" style="height:200px"><div class="ball" id="A" style="left:20px;top:70px"></div><div class="ball" id="B" style="left:330px;top:70px"></div></div><div class="msg" id="m6"></div></div>
+<div class="card"><h3>ผลของแรงไฟฟ้าในชีวิตประจำวัน</h3><div class="grid">
+<div>🎈👧 ลูกโป่งถูผมแล้วดูดเส้นผมให้ตั้งขึ้น</div><div>📏📄 ไม้บรรทัดพลาสติกถูผ้าแล้วดูดเศษกระดาษ</div><div>👚 เสื้อผ้าที่ถูกันเกิดไฟฟ้าสถิต ติดกันหรือดูดฝุ่น</div><div>⚡🚪 ประกายไฟฟ้าสถิตเมื่อสัมผัสวัตถุ เช่น ลูกบิดประตูโลหะ</div><div>🌩️ ฟ้าแลบ ฟ้าผ่า เกิดจากประจุไฟฟ้าที่สะสมในก้อนเมฆถ่ายโอนไปยังก้อนเมฆอื่นหรือพื้นดิน</div></div></div></section>
+
+<section class="sec" id="quiz"><h2>📝 แบบทดสอบท้ายบทเรียน (15 ข้อ)</h2><div class="card" id="qb"></div></section>
+
+<section class="sec" id="sum"><h2>🌟 สรุปความรู้</h2><div class="card"><table>
+<tr><th></th><th>เปรียบเทียบ</th><th></th></tr>
+<tr><td><b>วงจรปิด</b> ทางครบ หลอดสว่าง</td><td>⇄</td><td><b>วงจรเปิด</b> ทางขาด หลอดดับ</td></tr>
+<tr><td><b>ตัวนำ</b> ไฟฟ้าผ่านได้ดี (โลหะ)</td><td>⇄</td><td><b>ฉนวน</b> ไฟฟ้าผ่านยาก (ยาง พลาสติก แก้ว ไม้แห้ง)</td></tr>
+<tr><td><b>อนุกรม</b> ทางเดียว หลอดขาด ดับทั้งหมด</td><td>⇄</td><td><b>ขนาน</b> หลายทาง หลอดขาด ดวงอื่นยังสว่าง</td></tr>
+<tr><td><b>ประจุชนิดเดียวกัน</b> ผลักกัน</td><td>⇄</td><td><b>ประจุต่างชนิด</b> ดึงดูดกัน</td></tr></table></div>
+<div class="card" style="text-align:center;font-size:20px">🔋→〰️→💡→〰️→🔋 กระแสไฟฟ้าต้องไหลครบรอบ<br>➕ ➖ ถูกัน ประจุถ่ายโอน เกิดแรงไฟฟ้า ⚡🌩️</div></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const PAGES=[['home','🏠 หน้าแรก'],['l1','1 วงจรอย่างง่าย'],['lab','🔬 ห้องทดลองวงจร'],['l2','2 ตัวนำ-ฉนวน'],['l3','3 อนุกรม-ขนาน'],['l4','4–5 แรงไฟฟ้า'],['quiz','📝 แบบทดสอบ'],['sum','🌟 สรุป']];
+$('#nav').innerHTML=PAGES.map(p=>`<button data-g="${p[0]}" onclick="go('${p[0]}')">${p[1]}</button>`).join('');
+$('#menu').innerHTML=PAGES.slice(1).map(p=>`<button class="menu" onclick="go('${p[0]}')">${p[1]}</button>`).join('');
+function go(id){$$('.sec').forEach(e=>e.classList.toggle('on',e.id==id));$$('nav button').forEach(b=>b.classList.toggle('a',b.dataset.g==id));scrollTo(0,0);if(id=='quiz'&&!Q.on)Q.start()}
+go('home');
+/* ===== circuit renderer ===== */
+const C=[[40,30],[280,30],[280,170],[40,170]],ROT=[0,90,180,270];
+const mid=i=>{const a=C[i],b=C[(i+1)%4];return[(a[0]+b[0])/2,(a[1]+b[1])/2]};
+class Circ{
+ constructor(svg,msg,st,edit){this.svg=svg;this.msg=msg;this.st=st;this.edit=edit;this.tool='hand';
+  svg.addEventListener('click',e=>{const s=e.target.closest('[data-s]'),j=e.target.closest('[data-j]');
+   if(j&&this.edit){this.st.j[+j.dataset.j]=!this.st.j[+j.dataset.j]}
+   else if(s){const i=+s.dataset.s,it=this.st.items[i];
+    if(this.tool=='hand'||!this.edit){if(it=='switch')this.st.sw[i]=!this.st.sw[i]}
+    else if(this.tool=='erase')this.st.items[i]=null;else{this.st.items[i]=this.tool;this.st.sw[i]=false}}
+   this.render()});this.render()}
+ check(){const it=this.st.items;
+  if(it.some(x=>!x))return[0,'ยังมีช่องว่างในวงจร ลองใส่อุปกรณ์หรือสายไฟให้ครบทั้ง 4 ช่อง'];
+  if(!it.includes('battery'))return[0,'ยังไม่มีเซลล์ไฟฟ้า จึงไม่มีแหล่งพลังงาน หลอดไฟไม่สว่าง'];
+  if(!it.includes('bulb'))return[0,'ยังไม่มีหลอดไฟในวงจร'];
+  if(this.st.j.some(x=>!x))return[0,'สายไฟยังต่อไม่ครบ (จุดสีแดง) วงจรเปิด กระแสไฟฟ้าไหลไม่ครบรอบ หลอดไฟจึงไม่สว่าง'];
+  if(it.some((x,i)=>x=='switch'&&!this.st.sw[i]))return[0,'สวิตช์เปิดอยู่ (ตัดวงจร) วงจรเปิด กระแสไฟฟ้าไหลไม่ได้ หลอดไฟจึงดับ'];
+  return[1,'วงจรปิด! กระแสไฟฟ้าไหลครบรอบ หลอดไฟจึงสว่าง 💡'];}
+ render(){const[lit,t]=this.check(),st=this.st;let h='';
+  for(let i=0;i<4;i++){const a=C[i],b=C[(i+1)%4];h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#64748b" stroke-width="6" stroke-linecap="round" ${st.items[i]?'':'stroke-dasharray="4 8"'}/>`}
+  if(lit)h+=`<polygon class="flow" fill="none" points="${C.map(c=>c.join(',')).join(' ')}"/>`;
+  for(let i=0;i<4;i++){const[x,y]=mid(i),it=st.items[i];let g='';
+   if(it=='battery')g=`<g transform="rotate(${ROT[i]})"><rect x="-22" y="-11" width="44" height="22" rx="4" fill="#2563eb"/><rect x="22" y="-5" width="6" height="10" fill="#facc15"/><text x="8" y="6" fill="#fff" font-size="16" font-weight="800">+</text><text x="-18" y="6" fill="#fff" font-size="16" font-weight="800">−</text></g>`;
+   else if(it=='bulb')g=`${lit?'<circle class="glow" r="32" fill="#fde047" opacity=".6"/>':''}<circle r="17" fill="${lit?'#fde047':'#e5e7eb'}" stroke="#475569" stroke-width="3"/><path d="M-7 7L-4-5 0 5 4-5 7 7" fill="none" stroke="#475569" stroke-width="2"/>`;
+   else if(it=='switch'){const c=st.sw[i];g=`<rect x="-24" y="-14" width="48" height="28" rx="6" fill="#fff" opacity=".9"/><circle cx="-18" r="4" fill="#475569"/><circle cx="18" r="4" fill="#475569"/><line x1="-18" y1="0" x2="${c?18:12}" y2="${c?0:-18}" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>`}
+   else if(it=='wire')g=`<circle r="4" fill="#64748b"/>`;
+   else g=`<rect x="-22" y="-14" width="44" height="28" rx="8" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4"/><text y="6" text-anchor="middle" fill="#94a3b8" font-size="16">?</text>`;
+   h+=`<g data-s="${i}" transform="translate(${x},${y})" style="cursor:pointer"><rect x="-30" y="-22" width="60" height="44" fill="transparent"/>${g}</g>`}
+  for(let i=0;i<4;i++){const[x,y]=C[i];h+=`<g data-j="${i}" style="cursor:${this.edit?'pointer':'default'}"><circle cx="${x}" cy="${y}" r="11" fill="${st.j[i]?'#22c55e':'#fff'}" stroke="${st.j[i]?'#166534':'#ef4444'}" stroke-width="3"/>${st.j[i]?'':`<text x="${x}" y="${y+5}" text-anchor="middle" fill="#ef4444" font-size="14" font-weight="800">✕</text>`}</g>`}
+  this.svg.innerHTML=h;this.msg.textContent=t;this.msg.className='msg '+(lit?'ok':'no');this.after&&this.after()}}
+const demo=new Circ($('#s1'),$('#m1'),{items:['battery','bulb','switch','wire'],sw:[0,0,1,0],j:[1,1,1,1]},false);
+demo.toggle=()=>{demo.st.sw[2]=!demo.st.sw[2];demo.render()};
+demo.after=()=>{$('#sw1').textContent=demo.st.sw[2]?'สวิตช์ปิด (วงจรครบ) – คลิกเพื่อเปิดสวิตช์':'สวิตช์เปิด (วงจรขาด) – คลิกเพื่อปิดสวิตช์'};demo.render();
+const lab=new Circ($('#s2'),$('#m2'),{items:[null,null,null,null],sw:[0,0,0,0],j:[0,0,0,0]},true);
+lab.reset=()=>{lab.st={items:[null,null,null,null],sw:[0,0,0,0],j:[0,0,0,0]};lab.render()};
+const TL=[['hand','✋ กดสวิตช์'],['battery','🔋 เซลล์'],['bulb','💡 หลอดไฟ'],['switch','🎚️ สวิตช์'],['wire','〰️ สายไฟ'],['erase','🧽 ลบ']];
+$('#tools').innerHTML=TL.map(t=>`<button class="btn b ${t[0]=='hand'?'on':''}" data-t="${t[0]}">${t[1]}</button>`).join('');
+$('#tools').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;lab.tool=b.dataset.t;$$('#tools .btn').forEach(x=>x.classList.toggle('on',x==b))};
+/* ===== lesson 2 ===== */
+const MAT=[['🪙','เหรียญโลหะ',1],['🧽','ยางลบ',0],['📏','ไม้บรรทัดพลาสติก',0],['🟠','ลวดทองแดง',1],['🥛','แท่งแก้ว',0]];
+const tested={};
+$('#mats').innerHTML=MAT.map((m,i)=>`<button class="btn" onclick="tryMat(${i})">${m[0]} ${m[1]}</button>`).join('');
+function tryMat(i){const m=MAT[i];$('#slot').textContent=m[0];$('#b2').style.filter=m[2]?'none':'grayscale(1)';$('#b2').style.textShadow=m[2]?'0 0 20px #facc15':'none';
+ $('#m3').textContent=m[2]?`${m[1]} เป็นตัวนำไฟฟ้า กระแสไฟฟ้าไหลผ่านได้ หลอดไฟสว่าง`:`${m[1]} เป็นฉนวนไฟฟ้า กระแสไฟฟ้าไหลผ่านไม่ได้ หลอดไฟไม่สว่าง`;$('#m3').className='msg '+(m[2]?'ok':'no');
+ tested[i]=1;$('#tb2').innerHTML='<tr><th>วัสดุ</th><th>หลอดไฟ</th><th>ชนิด</th></tr>'+Object.keys(tested).map(k=>`<tr><td>${MAT[k][0]} ${MAT[k][1]}</td><td>${MAT[k][2]?'สว่าง':'ไม่สว่าง'}</td><td>${MAT[k][2]?'ตัวนำ':'ฉนวน'}</td></tr>`).join('');
+ if(Object.keys(tested).length==5)$('#m3b').textContent='สรุป: วัสดุที่เป็นโลหะเป็นตัวนำไฟฟ้า ส่วนยาง พลาสติก และแก้วเป็นฉนวนไฟฟ้า';}
+/* ===== lesson 3 ===== */
+const L3={nb:2,nc:1,bm:'s',cm:'s',off:{},
+ draw(){const{nb,nc,bm,cm}=this,V=cm=='s'?nc*1.5:1.5;
+  $('#nb').innerHTML=[1,2,3].map(n=>`<button class="btn b ${n==nb?'on':''}" onclick="L3.nb=${n};L3.draw()">${n}</button>`).join('');
+  $('#nc').innerHTML=[1,2,3].map(n=>`<button class="btn b ${n==nc?'on':''}" onclick="L3.nc=${n};L3.draw()">${n}</button>`).join('');
+  $('#cells').textContent=Array(nc).fill('🔋').join(cm=='s'?'➕':' ‖ ')+(cm=='s'?'  (ต่อแบบอนุกรม: บวกต่อลบ)':'  (ต่อแบบขนาน: บวกกับบวก ลบกับลบ)');
+  const idx=[...Array(nb).keys()],anyOff=idx.some(i=>this.off[i]);let out='';
+  const lv=i=>{if(this.off[i])return 0;if(bm=='s')return anyOff?0:V/nb;return V};
+  out=idx.map(i=>{const v=lv(i),on=v>0,b=v/1.5;return`<div class="bulb" onclick="L3.off[${i}]=!L3.off[${i}];L3.draw()" style="filter:${on?`drop-shadow(0 0 ${Math.min(b,2)*10}px #f59e0b) brightness(${.8+Math.min(b,2)*.2})`:'grayscale(1) brightness(.8)'}">${this.off[i]?'⚫':'💡'}<div style="font-size:13px">${on?(b>1.2?'สว่างมาก':b>.6?'สว่างปกติ':'สลัว'):'ดับ'}</div></div>`}).join('');
+  $('#bl').innerHTML=`<div class="bulbs ${bm=='p'?'par':''}">${out}</div>`;
+  let m=bm=='s'?(anyOff?'หลอดดวงหนึ่งขาด วงจรเปิด หลอดทุกดวงดับ':nb>1?'ต่ออนุกรม: กระแสไหลทางเดียว เมื่อมีหลอดมากขึ้น แต่ละดวงสว่างลดลง':'หลอดเดียวในวงจร'):'ต่อขนาน: หลอดแต่ละดวงอยู่คนละแขนง ถอดดวงหนึ่ง ดวงอื่นยังสว่าง';
+  m+=cm=='s'?(nc>1?' · เซลล์อนุกรมมากขึ้น หลอดสว่างมากขึ้น':''):(nc>1?' · เซลล์ขนาน สว่างเท่าเซลล์เดียว แต่ใช้ได้นานขึ้น':'');$('#m4').textContent=m}};L3.draw();
+/* ===== drag helper ===== */
+function drag(el,box,cb){el.onpointerdown=e=>{e.preventDefault();el.setPointerCapture(e.pointerId);const r=box.getBoundingClientRect(),dx=e.clientX-r.left-el.offsetLeft,dy=e.clientY-r.top-el.offsetTop;
+ el.onpointermove=ev=>{let x=ev.clientX-r.left-dx,y=ev.clientY-r.top-dy;x=Math.max(0,Math.min(box.clientWidth-el.offsetWidth,x));y=Math.max(0,Math.min(box.clientHeight-el.offsetHeight,y));el.style.left=x+'px';el.style.top=y+'px';cb(x,y)};el.onpointerup=()=>{el.onpointermove=null}}}
+/* ===== electrostatics ===== */
+const E1={rub:0,obj:'🎈',bits:[],
+ init(){const st=$('#st1');for(let i=0;i<5;i++){const b=document.createElement('div');b.className='bit';b.textContent='📄';b.hx=170+i*45;b.hy=245;b.style.left=b.hx+'px';b.style.top=b.hy+'px';st.appendChild(b);this.bits.push(b)}drag($('#bal'),st,(x,y)=>this.mv(x,y))},
+ mv(x,y){const bal=$('#bal'),h=$('#hair'),cx=x+30,cy=y+30;
+  if(this.obj!='🪵'&&cx>h.offsetLeft&&cx<h.offsetLeft+h.offsetWidth&&cy>h.offsetTop-20&&cy<h.offsetTop+h.offsetHeight){this.rub++;}
+  const q=this.obj=='🪵'?0:Math.min(this.rub/30,1),n=Math.ceil(q*5);
+  $('#balc').textContent='−'.repeat(n);$('#hc').textContent='+'.repeat(n);
+  let near=0;this.bits.forEach(b=>{const bx=b.hx+10,by=b.hy+10,d=Math.hypot(cx-bx,cy-by);
+   if(q>.3&&d<150){near=1;const t=Math.min(1,(150-d)/80);b.style.left=(b.hx+(cx-30+20-b.hx)*t)+'px';b.style.top=(b.hy+(y+52-b.hy)*t)+'px'}else{b.style.left=b.hx+'px';b.style.top=b.hy+'px'}});
+  const m=$('#m5');m.className='msg';
+  m.textContent=this.obj=='🪵'?'ไม้แห้งถูผมแล้วเกิดประจุได้น้อยมาก จึงไม่ดูดเศษกระดาษ (ลองเปลี่ยนเป็นลูกโป่งหรือไม้บรรทัด)':q==0?'ยังไม่มีประจุ เศษกระดาษไม่เคลื่อนที่ ลองถูที่ผมหลายๆ ครั้ง':q<=.3?'เริ่มเกิดประจุแล้ว ถูต่ออีก':near?'วัตถุมีประจุลบมาก ดึงดูดเศษกระดาษ (กระดาษเป็นกลาง เกิดแรงดึงดูดโดยไม่ต้องสัมผัส) ⚡':'วัตถุมีประจุลบแล้ว (ผมมีประจุบวก) ลองนำไปใกล้เศษกระดาษ'; m.className+=near?' ok':'';},
+ pick(o){this.obj=o;$('#bal').firstChild.textContent=o;this.reset()},
+ reset(){this.rub=0;$('#bal').style.left='200px';$('#bal').style.top='20px';$('#balc').textContent='';$('#hc').textContent='';this.bits.forEach(b=>{b.style.left=b.hx+'px';b.style.top=b.hy+'px'});$('#m5').textContent='ลากวัตถุไปถูที่ผม';$('#m5').className='msg'}};E1.init();
+const E2={A:1,B:-1,base:[330,70],
+ init(){drag($('#A'),$('#st2'),()=>this.mv());this.set('A',1);this.set('B',-1)},
+ set(k,v){this[k]=v;const e=$('#'+k);e.textContent=v>0?'+':'−';e.style.background=v>0?'#ef4444':'#2563eb';this.mv()},
+ mv(){const a=$('#A'),b=$('#B'),dx=this.base[0]-a.offsetLeft,dy=this.base[1]-a.offsetTop,d=Math.hypot(dx,dy)||1,R=170;let f=0;
+  if(d<R)f=(R-d)/R*90*(this.A*this.B>0?1:-1);
+  let nx=this.base[0]+dx/d*f,ny=this.base[1]+dy/d*f;nx=Math.max(0,Math.min($('#st2').clientWidth-54,nx));ny=Math.max(0,Math.min(146,ny));
+  if(this.A*this.B<0&&d<R){nx=Math.max(a.offsetLeft+54,nx)}
+  b.style.left=nx+'px';b.style.top=ny+'px';
+  const same=this.A*this.B>0;$('#m6').className='msg '+(d<R?'ok':'');$('#m6').textContent=d>=R?'ลากลูกบอล A เข้าใกล้ B (ยังอยู่ไกล ไม่เกิดแรงที่สังเกตได้)':same?'ประจุชนิดเดียวกัน ผลักกัน B เคลื่อนที่หนีออกจาก A':'ประจุต่างชนิดกัน ดึงดูดกัน B เคลื่อนที่เข้าหา A'}};E2.init();
+/* ===== quiz ===== */
+const QS=[['หลอดไฟจะสว่างเมื่อวงจรเป็นแบบใด','วงจรปิด','วงจรเปิด','วงจรขาด','ไม่มีเซลล์ไฟฟ้า','วงจรปิดมีทางครบ กระแสไฟฟ้าจึงไหลผ่านหลอดไฟ'],
+['อุปกรณ์ใดเป็นแหล่งพลังงานในวงจร','เซลล์ไฟฟ้า','สวิตช์','สายไฟ','หลอดไฟ','เซลล์ไฟฟ้าให้พลังงานไฟฟ้าแก่วงจร'],
+['สวิตช์ทำหน้าที่อะไร','ปิดหรือเปิดวงจร','ให้แสงสว่าง','ผลิตไฟฟ้า','เก็บประจุ','สวิตช์ควบคุมให้กระแสไฟฟ้าไหลหรือไม่ไหล'],
+['ข้อใดเป็นตัวนำไฟฟ้า','ลวดทองแดง','ยางลบ','แท่งแก้ว','ไม้แห้ง','ทองแดงเป็นโลหะ ให้กระแสไฟฟ้าผ่านได้ดี'],
+['ข้อใดเป็นฉนวนไฟฟ้า','พลาสติก','เหล็ก','เงิน','อะลูมิเนียม','พลาสติกไม่ยอมให้กระแสไฟฟ้าผ่านได้ง่าย'],
+['เหตุใดสายไฟจึงหุ้มด้วยพลาสติก','ป้องกันไฟฟ้าดูด เพราะพลาสติกเป็นฉนวน','เพื่อให้ไฟแรงขึ้น','เพื่อให้หนักขึ้น','เพื่อให้เกิดประจุ','ฉนวนช่วยกั้นไม่ให้กระแสไฟฟ้าไปถูกตัวเรา'],
+['ต่อหลอดไฟแบบอนุกรม หลอดหนึ่งขาด จะเกิดอะไรขึ้น','หลอดทุกดวงดับ','ดวงอื่นสว่างต่อ','ดวงอื่นสว่างขึ้น','ไม่เปลี่ยนแปลง','อนุกรมมีเส้นทางเดียว เมื่อขาดวงจรจึงเปิด'],
+['ต่อหลอดไฟแบบขนาน หลอดหนึ่งขาด จะเกิดอะไรขึ้น','ดวงอื่นยังสว่างได้','ทุกดวงดับ','ทุกดวงสว่างน้อยลง','เซลล์หมดทันที','ขนานมีหลายเส้นทาง ดวงอื่นยังมีทางให้กระแสไหล'],
+['เพิ่มหลอดไฟแบบอนุกรม เมื่อใช้เซลล์เท่าเดิม แต่ละดวงจะเป็นอย่างไร','สว่างลดลง','สว่างมากขึ้น','เท่าเดิมเสมอ','ดับทันที','ความต่างศักย์ถูกแบ่งให้หลอดหลายดวง'],
+['การต่อหลอดแบบใดมีกระแสไฟฟ้าหลายเส้นทาง','แบบขนาน','แบบอนุกรม','วงจรเปิด','ไม่มีแบบใด','ขนานแยกเป็นแขนงหลายทาง'],
+['ต่อเซลล์ไฟฟ้า 2 เซลล์แบบอนุกรม หลอดไฟจะเป็นอย่างไรเทียบกับ 1 เซลล์','สว่างกว่า','สลัวกว่า','ดับ','เท่าเดิม','เซลล์อนุกรมรวมพลังงานกัน'],
+['ประจุไฟฟ้าชนิดเดียวกันมีแรงต่อกันอย่างไร','ผลักกัน','ดึงดูดกัน','ไม่มีแรง','รวมกันเป็นหนึ่ง','ประจุชนิดเดียวกันผลักกัน'],
+['ประจุไฟฟ้าต่างชนิดกัน (+ กับ −) มีแรงต่อกันอย่างไร','ดึงดูดกัน','ผลักกัน','ไม่มีแรง','ระเบิด','ประจุต่างชนิดดึงดูดกัน'],
+['เหตุใดลูกโป่งที่ถูผมแล้วดูดเศษกระดาษได้','เกิดแรงไฟฟ้าจากประจุที่ถ่ายโอนเมื่อถูกัน','มีแม่เหล็กอยู่ในลูกโป่ง','ลมเป่า','แรงโน้มถ่วงของโลก','การถูทำให้เกิดประจุ แล้วเกิดแรงไฟฟ้าโดยไม่ต้องสัมผัส'],
+['ฟ้าแลบและฟ้าผ่าเกี่ยวข้องกับอะไร','การถ่ายโอนประจุไฟฟ้าที่สะสมในก้อนเมฆ','เสียงที่ดังมาก','ความร้อนจากดวงอาทิตย์เท่านั้น','ลมพัดแรง','ประจุไฟฟ้าสะสมแล้วถ่ายโอน เกิดประกายขนาดใหญ่']];
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const Q={on:0,
+ start(){this.on=1;this.qs=sh(QS);this.i=0;this.sc=0;this.show()},
+ show(){const q=this.qs[this.i];if(!q){const p=Math.round(this.sc/15*100);$('#qb').innerHTML=`<h3>ได้ ${this.sc} / 15 คะแนน (${p}%)</h3><div class="msg ${p>=60?'ok':'no'}">${p>=80?'🌟 ดีเยี่ยม! เข้าใจเนื้อหาดีมาก':p>=60?'👍 ดี เข้าใจเนื้อหาส่วนใหญ่ ทบทวนอีกนิดนะ':'📖 ควรทบทวนบทเรียนอีกครั้ง แล้วลองทำใหม่'}</div><button class="btn" onclick="Q.start()">ทำแบบทดสอบใหม่</button>`;return}
+  this.opts=sh(q.slice(1,5));$('#qb').innerHTML=`<small>ข้อ ${this.i+1} / 15</small><h3>${q[0]}</h3>`+this.opts.map((o,k)=>`<button class="opt" onclick="Q.ans(${k})">${o}</button>`).join('')+'<div id="qx"></div>'},
+ ans(k){const q=this.qs[this.i],ok=this.opts[k]==q[1];if(ok)this.sc++;$$('.opt').forEach((b,n)=>{b.disabled=1;if(this.opts[n]==q[1])b.classList.add('r');else if(n==k)b.classList.add('w')});
+  $('#qx').innerHTML=`<div class="msg ${ok?'ok':'no'}">${ok?'✅ ถูกต้อง! ':'❌ ยังไม่ถูก เฉลย: '+q[1]+' · '}${q[5]}</div><button class="btn b" onclick="Q.i++;Q.show()">${this.i<14?'ข้อต่อไป →':'ดูคะแนน'}</button>`}};
+</script></body></html>
